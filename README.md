@@ -28,109 +28,142 @@ The project combines established physics, advanced mathematics, predictive stati
 
 ## Numerical Engineering Overview by Phase
 
-Phase 0 — Solar Irradiance
-Establishes the fundamental equation used to calculate available solar energy. The numerical example below uses the current Phase 1 operating distance.
-Input / Output	Value
-Solar luminosity	382,800,000,000,000,000,000,000,000 W (382.80E24 W)
-Distance from Sun	44,879,361,210 m (44.88E9 m); 0.30 AU
-Calculated irradiance	15,124.071838 W/m² (15.12E3 W/m²)The actual Phase 0 computational output remains the unevaluated solar irradiance equation.
+---
 
+## Numerical Engineering Overview by Phase
 
-Phase 1 — Solar Sheet
-Collects solar radiation and converts a portion of it into electrical power using photovoltaic cells.
-Parameter	Value
-Input irradiance	15,124.071838 W/m² (15.12E3 W/m²)
-Distance from Sun	44,879,361,210 m (44.88E9 m); 0.30 AU
-Collector diameter	50,000,000 m (50.00E6 m)
-Collector surface area	1,963,495,408,493,621 m² (1.96E15 m²)
-Reflector thickness	0.00000005 m (50.00E-9 m)
-Specular reflectivity	74%
-Diffuse reflectivity	12%
-Reflector absorptivity	14%
-Photovoltaic coverage	0.025497121% (25.50E-3%)
-Photovoltaic efficiency	16%
-Collector modules	196,349,540,850 (196.35E9)
-Target installed mass	2,462,305,167,420 kg (2.46E12 kg)
-Output electrical power	1,211,461,869,080,266 W (1.21E15 W)
+> > All values are per pole unless otherwise specified.
 
-Phase 2 — R–C–R Circuit
-Conditions the generated electricity through two resistors and an intermediate capacitor that provides temporary energy storage.
-Parameter	Value
-Input electrical power	1,211,461,869,080,266 W (1.21E15 W)
-Module input voltage	400 V
-Module input current	15.424812 A (15.42E0 A)
-First resistance	1.296612 Ω (1.30E0 Ω)
-Capacitor voltage	380 V
-Capacitance	0.000751465180 F (751.47E-6 F)
-Stored energy per capacitor	54.255786 J (54.26E0 J)
-Equivalent capacitor population	196,349,540,850 (196.35E9)
-Last resistance	1.231782 Ω (1.23E0 Ω)
-Module output voltage	361 V
-Conditional circuit efficiency	90.25%
-Electrical power losses	118,117,532,235,326 W (118.12E12 W)
-Output conditioned power	1,093,344,336,844,940 W (1.09E15 W)
+### Phase 0 — Solar Irradiance
 
-Phase 3 — Magnetron
-Investigates the conversion of conditioned electricity into microwave radiation through high-capacity individual magnetrons.
-Parameter	Value
-Input conditioned power	1,093,344,336,844,940 W (1.09E15 W)
-Individual magnetron population target	155,844 (155.84E3)
-Individual maximum DC input target	Approximately 7,022,416,481 W (7.02E9 W)
-Individual maximum microwave output target	Approximately 6,320,174,833 W (6.32E9 W)
-Conditional conversion efficiency	90%
-Conversion waste heat	109,334,433,684,494 W (109.33E12 W)
-Radiator temperature	350°C
-Ideal RF radiator area	Approximately 17,561,633,209 m² (17.56E9 m²)
-Conditional microwave output	984,009,903,160,446 W (984.01E12 W)The individual magnetron capacity and conversion efficiency remain conditional theoretical targets.
+> > Establishes the fundamental equation used to calculate available solar energy. The numerical example below uses the current Phase 1 operating distance.
+> >
+> > | Input / Output | Value |
+> > |---|---:|
+> > | Solar luminosity | 382,800,000,000,000,000,000,000,000 W (382.80E24 W) |
+> > | Distance from Sun | 44,879,361,210 m (44.88E9 m); 0.30 AU |
+> > | **Calculated irradiance** | **15,124.071838 W/m² (15.12E3 W/m²)** |
+> >
+> > The actual Phase 0 computational output remains the unevaluated solar irradiance equation.
 
+### Phase 1 — Solar Sheet
 
-Phase 4 — Microwave Propagation
-Investigates microwave propagation through interplanetary space from the solar collectors toward Earth.
-Parameter	Value
-Input microwave power	984,009,903,160,446 W (984.01E12 W)
-Collector distance from Sun	44,879,361,210 m (44.88E9 m); 0.30 AU
-Nominal Earth distance from Sun	149,597,870,700 m (149.60E9 m); 1.00 AU
-Illustrative propagation distance	156,184,762,319 m (156.18E9 m); 1.04 AU
-Speed of light	299,792,458 m/s (299.79E6 m/s)
-Propagation time	520.976289 seconds (520.98E0 s)
-Propagation time	8.682938 minutes (8.68E0 min)
-Theoretical energy-conservation upper bound	984,009,903,160,446 W (984.01E12 W)
-Possible received power range	0–984,009,903,160,446 W (0–984.01E12 W)This range is an energy-conservation bound, not a prediction of received power. Actual transmission efficiency, received power and environmentally acceptable transfer capacity remain undetermined.
+> > Collects solar radiation and converts a portion of it into electrical power using photovoltaic cells.
+> >
+> > | Parameter | Value |
+> > |---|---:|
+> > | **Input irradiance** | **15,124.071838 W/m² (15.12E3 W/m²)** |
+> > | Distance from Sun | 44,879,361,210 m (44.88E9 m); 0.30 AU |
+> > | Collector diameter | 50,000,000 m (50.00E6 m) |
+> > | Collector surface area | 1,963,495,408,493,621 m² (1.96E15 m²) |
+> > | Reflector thickness | 0.00000005 m (50.00E-9 m) |
+> > | Specular reflectivity | 74% |
+> > | Diffuse reflectivity | 12% |
+> > | Reflector absorptivity | 14% |
+> > | Photovoltaic coverage | 0.025497121% (25.50E-3%) |
+> > | Photovoltaic efficiency | 16% |
+> > | Collector modules | 196,349,540,850 (196.35E9) |
+> > | Target installed mass | 2,462,305,167,420 kg (2.46E12 kg) |
+> > | **Output electrical power** | **1,211,461,869,080,266 W (1.21E15 W)** |
 
+### Phase 2 — R–C–R Circuit
 
-Phase 5 — Earth Reception and Distribution
-Future development will investigate microwave reception, electrical conversion, storage and distribution.
-Parameter	Value
-Theoretical input power bound	0–984,009,903,160,446 W (0–984.01E12 W)
-Established receiving stations	0
-Completed engineering models	0
-Verified delivered electrical power	Not determinedDevelopment has not begun.
+> > Conditions the generated electricity through two resistors and an intermediate capacitor that provides temporary energy storage.
+> >
+> > | Parameter | Value |
+> > |---|---:|
+> > | **Input electrical power** | **1,211,461,869,080,266 W (1.21E15 W)** |
+> > | Module input voltage | 400 V |
+> > | Module input current | 15.424812 A (15.42E0 A) |
+> > | First resistance | 1.296612 Ω (1.30E0 Ω) |
+> > | Capacitor voltage | 380 V |
+> > | Capacitance | 0.000751465180 F (751.47E-6 F) |
+> > | Stored energy per capacitor | 54.255786 J (54.26E0 J) |
+> > | Equivalent capacitor population | 196,349,540,850 (196.35E9) |
+> > | Last resistance | 1.231782 Ω (1.23E0 Ω) |
+> > | Module output voltage | 361 V |
+> > | Conditional circuit efficiency | 90.25% |
+> > | Electrical power losses | 118,117,532,235,326 W (118.12E12 W) |
+> > | **Output conditioned power** | **1,093,344,336,844,940 W (1.09E15 W)** |
 
+### Phase 3 — Magnetron
 
-Complete Numerical Power Overview
-Phase	Power per Pole	Combined Power
-Phase 1 — Electrical generation	1,211,461,869,080,266 W (1.21E15 W)	2,422,923,738,160,532 W (2.42E15 W)
-Phase 2 — Electrical conditioning	1,093,344,336,844,940 W (1.09E15 W)	2,186,688,673,689,880 W (2.19E15 W)
-Phase 3 — Conditional microwave generation	984,009,903,160,446 W (984.01E12 W)	1,968,019,806,320,892 W (1.97E15 W)
-Phase 4 — Energy-conservation upper bound	984,009,903,160,446 W (984.01E12 W)	1,968,019,806,320,892 W (1.97E15 W)
-Phase 5 — Delivered electricity	Undetermined	Undetermined
+> > Investigates the conversion of conditioned electricity into microwave radiation through high-capacity individual magnetrons.
+> >
+> > | Parameter | Value |
+> > |---|---:|
+> > | **Input conditioned power** | **1,093,344,336,844,940 W (1.09E15 W)** |
+> > | Individual magnetron population target | 155,844 (155.84E3) |
+> > | Individual maximum DC input target | Approximately 7,022,416,481 W (7.02E9 W) |
+> > | Individual maximum microwave output target | Approximately 6,320,174,833 W (6.32E9 W) |
+> > | Conditional conversion efficiency | 90% |
+> > | Conversion waste heat | 109,334,433,684,494 W (109.33E12 W) |
+> > | Radiator temperature | 350°C |
+> > | Ideal RF radiator area | Approximately 17,561,633,209 m² (17.56E9 m²) |
+> > | **Conditional microwave output** | **984,009,903,160,446 W (984.01E12 W)** |
+> >
+> > The individual magnetron capacity and conversion efficiency remain conditional theoretical targets.
 
-Combined Component Population
-Component	Per Pole	Combined
-Solar collectors	1	2
-Management sectors	999	1,998
-Collector modules	196,349,540,850 (196.35E9)	392,699,081,700 (392.70E9)
-Equivalent capacitors	196,349,540,850 (196.35E9)	392,699,081,700 (392.70E9)
-Individual magnetron targets	155,844 (155.84E3)	311,688 (311.69E3)
+### Phase 4 — Microwave Propagation
 
-Overall Conditional Energy Conversion
-Parameter	Value
-Combined generated electrical power	2,422,923,738,160,532 W (2.42E15 W)
-Combined electrical conditioning losses	236,235,064,470,652 W (236.24E12 W)
-Combined microwave conversion losses	218,668,867,368,988 W (218.67E12 W)
-Combined conditional microwave production	1,968,019,806,320,892 W (1.97E15 W)
-Overall electrical-to-microwave efficiency	81.225% (81.23E0%)
+> > Investigates microwave propagation through interplanetary space from the solar collectors toward Earth.
+> >
+> > | Parameter | Value |
+> > |---|---:|
+> > | **Input microwave power** | **984,009,903,160,446 W (984.01E12 W)** |
+> > | Collector distance from Sun | 44,879,361,210 m (44.88E9 m); 0.30 AU |
+> > | Nominal Earth distance from Sun | 149,597,870,700 m (149.60E9 m); 1.00 AU |
+> > | Illustrative propagation distance | 156,184,762,319 m (156.18E9 m); 1.04 AU |
+> > | Speed of light | 299,792,458 m/s (299.79E6 m/s) |
+> > | Propagation time | 520.976289 seconds (520.98E0 s) |
+> > | Propagation time | 8.682938 minutes (8.68E0 min) |
+> > | Theoretical energy-conservation upper bound | 984,009,903,160,446 W (984.01E12 W) |
+> > | **Possible received power range** | **0–984,009,903,160,446 W (0–984.01E12 W)** |
+> >
+> > This range is an energy-conservation bound, not a prediction of received power. Actual transmission efficiency, received power and environmentally acceptable transfer capacity remain undetermined.
 
+### Phase 5 — Earth Reception and Distribution
+
+> > Future development will investigate microwave reception, electrical conversion, storage and distribution.
+> >
+> > | Parameter | Value |
+> > |---|---:|
+> > | Theoretical input power bound | 0–984,009,903,160,446 W (0–984.01E12 W) |
+> > | Established receiving stations | 0 |
+> > | Completed engineering models | 0 |
+> > | Verified delivered electrical power | Not determined |
+> >
+> > Development has not begun.
+
+## Complete Numerical Power Overview
+
+> > | Phase | Power per Pole | Combined Power |
+> > |---|---:|---:|
+> > | Phase 1 — Electrical generation | 1,211,461,869,080,266 W (1.21E15 W) | 2,422,923,738,160,532 W (2.42E15 W) |
+> > | Phase 2 — Electrical conditioning | 1,093,344,336,844,940 W (1.09E15 W) | 2,186,688,673,689,880 W (2.19E15 W) |
+> > | Phase 3 — Conditional microwave generation | 984,009,903,160,446 W (984.01E12 W) | 1,968,019,806,320,892 W (1.97E15 W) |
+> > | Phase 4 — Energy-conservation upper bound | 984,009,903,160,446 W (984.01E12 W) | 1,968,019,806,320,892 W (1.97E15 W) |
+> > | Phase 5 — Delivered electricity | Undetermined | Undetermined |
+
+## Combined Component Population
+
+> > | Component | Per Pole | Combined |
+> > |---|---:|---:|
+> > | Solar collectors | 1 | 2 |
+> > | Management sectors | 999 | 1,998 |
+> > | Collector modules | 196,349,540,850 (196.35E9) | 392,699,081,700 (392.70E9) |
+> > | Equivalent capacitors | 196,349,540,850 (196.35E9) | 392,699,081,700 (392.70E9) |
+> > | Individual magnetron targets | 155,844 (155.84E3) | 311,688 (311.69E3) |
+
+## Overall Conditional Energy Conversion
+
+> > | Parameter | Value |
+> > |---|---:|
+> > | Combined generated electrical power | 2,422,923,738,160,532 W (2.42E15 W) |
+> > | Combined electrical conditioning losses | 236,235,064,470,652 W (236.24E12 W) |
+> > | Combined microwave conversion losses | 218,668,867,368,988 W (218.67E12 W) |
+> > | Combined conditional microwave production | 1,968,019,806,320,892 W (1.97E15 W) |
+> > | Overall electrical-to-microwave efficiency | 81.225% (81.23E0%) |
 -------------------------------------------------------------------------------------------
 DETAILS FOLLOW:
 
