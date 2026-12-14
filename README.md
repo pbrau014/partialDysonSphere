@@ -1,3 +1,5 @@
+https://discord.gg/n8uye3c4BA
+
 # Polar Collector Project
 
 ### Theoretical Partial Dyson Sphere — Solar Energy Collection, Conversion and Transmission
