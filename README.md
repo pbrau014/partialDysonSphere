@@ -2,62 +2,23 @@ https://discord.gg/n8uye3c4BA
 
 # Polar Collector Project
 
-### Theoretical Partial Dyson Sphere — Solar Energy Collection, Conversion and Transmission
+--
 
-## Overview
-
-The Polar Collector Project is an independent theoretical scientific and engineering research initiative investigating the collection, conversion, storage and transmission of solar energy on an astronomical scale.
-
-The project explores a partial Dyson sphere architecture consisting of two large, independently operating solar collectors positioned in the Sun's polar regions.
-
-Its primary objective is to investigate whether large-scale solar energy collection and electromagnetic energy transportation can be described through a coherent, mathematically supported engineering framework.
-
-The project combines established physics, advanced mathematics, predictive statistics, computational modeling and theoretical engineering.
-
-**Wolfram Mathematica and the Wolfram Language serve as the primary computational development environment.**
-
-## Project Objectives
+## 1. Project Objectives
 
 - Investigate astronomical-scale solar energy collection.
+  
 - Develop a mathematically consistent solar collector architecture.
+  
 - Optimize electrical generation relative to structural mass.
+  
 - Investigate electrical conditioning and capacitive energy storage.
+  
 - Explore increased individual magnetron conversion capability.
+  
 - Study microwave propagation through interplanetary space.
+  
 - Investigate the theoretical feasibility of energy reception and distribution near
-
----
-
-# POLAR COLLECTOR PROJECT
-
-## Theoretical Partial Dyson Sphere
-
-*Solar Energy Collection, Conversion and Transmission*
-
-## Project Summary
-
-The Polar Collector Project describes a theoretical partial Dyson sphere architecture formed by two independently operating solar collectors positioned in the Sun’s polar regions. The project’s consolidated numerical tables present nominal per-pole results alongside combined values for the two-collector model. The “Complete Numerical Power Overview” reports electrical generation of 1,211,461,869,080,266 W per pole and 2,422,923,738,160,532 W combined; electrical conditioning of 1,093,344,336,844,940 W per pole and 2,186,688,673,689,880 W combined; and conditional microwave generation of 984,009,903,160,446 W per pole and 1,968,019,806,320,892 W combined. The Phase 4 row retains the microwave-generation figure only as an “Energy-conservation upper bound,” while delivered electricity in Phase 5 is undetermined. The “Overall Conditional Energy Conversion” table itemizes combined electrical-conditioning losses of 236,235,064,470,652 W and microwave-conversion losses of 218,668,867,368,988 W, resulting in a stated overall electrical-to-microwave efficiency of 81.225%. The “Phase-to-Phase Power Retention” table reports cumulative retention of 100% at the electrical-generation baseline, 90.25% after electrical conditioning, and 81.225% after microwave conversion, corresponding to cumulative losses of 0%, 9.75%, and 18.775%; propagation and reception retention and losses remain undetermined. The “Combined Component Population” table lists 2 solar collectors, 1,998 management sectors, 392,699,081,700 collector modules, 392,699,081,700 equivalent capacitors, and 311,688 individual magnetron targets. These figures are theoretical model outputs and design targets. The numerical tables distinguish calculated or conditional values from quantities that remain undetermined; they do not establish demonstrated construction, operation, safe transmission, or delivered terrestrial electricity.
-
-## Abstract
-
-This research initiative examines whether astronomical-scale solar-energy collection and electromagnetic energy transportation can be represented through a coherent mathematical and computational framework. Wolfram Language and Mathematica provide the primary computational environment. The stated methodology draws on applied mathematics, statistics, numerical analysis, computational physics, and engineering, with emphasis on traceable assumptions, dimensional consistency, numerical stability, uncertainty assessment, and conservation requirements. The project distinguishes established physical relationships and mathematically evaluated results from design selections, conditional theoretical results, targets, and unresolved questions. Its findings are therefore presented as theoretical engineering work requiring further verification, rather than as evidence of an operational technology.
-
-
-## 1. Project Overview and Objectives
-
-The Polar Collector Project is an independent theoretical scientific and engineering research initiative investigating the collection, conversion, conditioning, storage and transmission of solar energy on an astronomical scale. It explores a partial Dyson sphere architecture consisting of two large, computationally independent solar collectors positioned in the Sun’s polar regions.
-
-The central objective is to determine whether astronomical-scale solar collection and electromagnetic energy transportation can be described within a coherent, mathematically supported engineering framework. The work combines established physics, advanced mathematics, predictive statistics, computational modeling and theoretical engineering. Wolfram Mathematica and the Wolfram Language serve as the governing computational environment.
-
-
-### Project vision
-
-Develop an interconnected theoretical architecture that collects solar energy, converts it to electricity, conditions the electrical output, converts electricity into microwave radiation, and investigates its transportation through interplanetary space. The project prioritizes mathematical consistency, energy conservation, physical feasibility, structural efficiency, minimum installed mass and practical energy generation.
-
-The long-term research objective is to investigate whether large-scale extraterrestrial solar-energy collection could contribute to future sustainable energy infrastructure. The project’s framing is an integrated mathematical model extending from fundamental solar irradiance to interplanetary energy transportation.
-
-
-### Scientific and engineering objectives
 
 - Investigate large-scale solar energy collection and mathematically consistent collector geometries.
 
@@ -71,6 +32,7 @@ The long-term research objective is to investigate whether large-scale extraterr
 
 - Maintain mathematical traceability, reproducible methods, and independent computational evaluations for Pole 1 and Pole 2.
 
+--
 
 ## 2. System Architecture and Development Status
 
@@ -84,28 +46,6 @@ The model is organized into six sequential phases. Each phase receives the gover
 | 3 | Magnetron | Microwave radiation model |
 | 4 | Microwave propagation | Conditional arrival model |
 | 5 | Earth reception and distribution | Delivered electrical power |
-
-
-### Computational independence
-
-Pole 1 and Pole 2 are maintained as independent theoretical engineering systems. Each retains its own solar environment, physical parameters, collector geometry, structural properties, gravitational and radiation-pressure calculations, thermal calculations, electrical generation and conditioning, microwave conversion, propagation calculations, numerical verification and computational state.
-
-Combined results are presented for aggregate reporting only; they do not replace independent pole calculations. Identical nominal values do not establish identical physical operating conditions at both poles.
-
-
-### Phase development and verification status
-
-| Phase | Development status | Verification status |
-| --- | --- | --- |
-| 0 — Solar irradiance | Established | Governing mathematical equation established |
-| 1 — Solar sheet | Conditional | Mathematical model evaluated; physical feasibility incomplete |
-| 2 — R–C–R circuit | Conditional | Circuit calculations evaluated; construction feasibility incomplete |
-| 3 — Magnetron | Tentatively closed | Individual magnetron capability remains unverified |
-| 4 — Microwave propagation | Under development | Actual transmission efficiency undetermined |
-| 5 — Earth reception and distribution | Not started | Not evaluated |
-
-_These statuses distinguish theoretical computational progress from physical engineering readiness. A phase may have calculated working values while its physical implementation remains unverified._
-
 
 ## 3. Governing Design Assumptions
 
@@ -127,9 +67,6 @@ The following values define the current nominal working configuration. They are 
 | Radiator temperature | 350°C | Design assumption |
 | Microwave propagation efficiency | Undetermined | Pending development |
 | Earth reception efficiency | Undetermined | Pending development |
-
-The collector diameter is a surface-equivalent geometric reference. It does not independently establish the final physical dimensions, projected area or curvature of the completed collector. Material properties, operating temperatures, component efficiencies and installed-mass requirements remain subject to further theoretical and physical verification.
-
 
 ## 4. Numerical Engineering Model by Phase
 
