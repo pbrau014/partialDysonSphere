@@ -180,56 +180,7 @@ _Development has not begun._
 | Verified delivered electrical power | Not determined |
 
 
-## 5. Integrated Power and Component Summaries
-
-The following tables consolidate the README’s repeated numerical summaries. The per-pole phase outputs are shown with their combined nominal values; Phase 4 repeats the Phase 3 power only as an energy-conservation upper bound, not as an estimated received-power result.
-
-| Phase / quantity | Power per pole | Combined power |
-| --- | --- | --- |
-| Phase 1 — Electrical generation | 1,211,461,869,080,266 W (1.21E15 W) | 2,422,923,738,160,532 W (2.42E15 W) |
-| Phase 2 — Electrical conditioning | 1,093,344,336,844,940 W (1.09E15 W) | 2,186,688,673,689,880 W (2.19E15 W) |
-| Phase 3 — Conditional microwave generation | 984,009,903,160,446 W (984.01E12 W) | 1,968,019,806,320,892 W (1.97E15 W) |
-| Phase 4 — Energy-conservation upper bound | 984,009,903,160,446 W (984.01E12 W) | 1,968,019,806,320,892 W (1.97E15 W) |
-| Phase 5 — Delivered electricity | Undetermined | Undetermined |
-
-Combined power is the arithmetic aggregation of the two nominal pole results for reporting purposes only.
-
-
-### Combined component population
-
-| Component | Per pole | Combined |
-| --- | --- | --- |
-| Solar collectors | 1 | 2 |
-| Management sectors | 999 | 1,998 |
-| Collector modules | 196,349,540,850 (196.35E9) | 392,699,081,700 (392.70E9) |
-| Equivalent capacitors | 196,349,540,850 (196.35E9) | 392,699,081,700 (392.70E9) |
-| Individual magnetron targets | 155,844 (155.84E3) | 311,688 (311.69E3) |
-
-Component populations represent the current theoretical model and design targets, not manufactured or experimentally demonstrated equipment.
-
-
-### Combined energy conversion and phase-to-phase retention
-
-| Energy-accounting item | Combined value |
-| --- | --- |
-| Generated electrical power | 2,422,923,738,160,532 W (2.42E15 W) |
-| Electrical conditioning losses | 236,235,064,470,652 W (236.24E12 W) |
-| Microwave conversion losses | 218,668,867,368,988 W (218.67E12 W) |
-| Conditional microwave production | 1,968,019,806,320,892 W (1.97E15 W) |
-| Overall electrical-to-microwave efficiency | 81.225% (81.23E0%) |
-
-| Phase | Individual phase efficiency | Cumulative power retention | Cumulative power loss |
-| --- | --- | --- | --- |
-| Phase 1 — Electrical generation | Baseline | 100% | 0% |
-| Phase 2 — Electrical conditioning | 90.25% | 90.25% | 9.75% |
-| Phase 3 — Microwave conversion | 90% | 81.225% (81.23E0%) | 18.775% (18.78E0%) |
-| Phase 4 — Microwave propagation | Undetermined | Undetermined | Undetermined |
-| Phase 5 — Earth reception and distribution | Undetermined | Undetermined | Undetermined |
-
-The 81.225% figure is conditional on the assumed electrical-conditioning and microwave-conversion performance. Propagation, reception, storage and distribution losses are not included. Overall efficiency from incident solar radiation to delivered terrestrial electricity has not been established.
-
-
-## 6. Mathematical and Computational Methodology
+## 5. Mathematical and Computational Methodology
 
 The project’s methodological framework draws on established mathematical, statistical and computational approaches to investigate theoretical physical behavior, engineering performance, numerical stability and uncertainty. The methods below are part of the framework; their inclusion does not imply that each method has already been executed or verified. Individual methods are applied where mathematically appropriate.
 
@@ -257,7 +208,7 @@ Wolfram Language and Mathematica provide the governing computational framework. 
 External computational methods may provide supplementary verification, approximation and independent comparison. Native Mathematica execution remains the governing baseline for complete model validation; full native execution of the integrated project remains outstanding.
 
 
-## 7. Verification and Interdisciplinary Review
+## 6. Verification and Interdisciplinary Review
 
 Mathematical results are evaluated within their governing equations, boundary conditions, physical assumptions and numerical uncertainties. Theoretical validity does not independently establish physical manufacturability or operational feasibility. Computational verification, physical feasibility and experimental validation are distinct stages of scientific development.
 
@@ -319,7 +270,7 @@ Successful mathematical evaluation does not eliminate the requirement for physic
 _These disciplines represent analytical review perspectives. AI-assisted interdisciplinary review does not constitute independent certification by human specialists or professional engineering authorities._
 
 
-## 10. Scientific and Engineering Terminology
+## 7. Scientific and Engineering Terminology
 
 | Term | Definition |
 | --- | --- |
