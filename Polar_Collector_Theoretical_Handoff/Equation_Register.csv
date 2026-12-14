@@ -1,0 +1,20 @@
+Equation ID,Phase,Expression,Assumptions and meaning,Wolfram section
+P0-E01,0,"S(L,r)=L/(4*pi*r^2)",Conservation of isotropic luminosity through a sphere,Phase0
+P1-E01,1,r=AU*r_AU; g=mu/r^2,SI conversion; point-Sun gravity,p1
+P1-E02,1,"A=pi*R^2; b=sqrt(R^2-h^2); Rc=R^2/(2h); N=ceil(A/a0); (q,k)=divmod(N,Sectors)","Surface-equivalent cap geometry, partition",p1
+P1-E03,1,A_PV=f*A; P1=S*A_PV*eta_PV,Sun-facing PV conversion; no shadowing,p1
+P1-E04,1,Qpv=(alphaPV-etaPV)*S*A_PV; T_K=(q/(eps*sigma))^(1/4); T_C=T_K-273.15,Radiative equilibrium; inhibited etaPV=0,p1
+P1-E05,1,F(theta)=S/c*[Aref*((1-rs)*cos(theta)+(2*rd/3)*cos(theta)^2+2*rs*cos(theta)^3)+A_PV*(2-alphaPV)]; M=0.9*F(0)/g; solve F(theta)=M*g,Ideal optical force; inverse-square radial cancellation; one-sided recoil bound 2*Qref/(3*c*M*g),p1
+P1-E06,1,Mfoil=rho*t*Aref; Mpv=mA_PV*A_PV,Areal mass; excludes support,p1
+P1-E07,1,K_m=sum_odd 16*sin(i*pi/2)*sin(j*pi/2)/(pi^4*i*j*(i^2+j^2)); T=K_m*p*l^2/w; stress=T/t; f11=sqrt(T/(rho*t))/(sqrt(2)*l),Ideal fixed-edge square membrane under uniform optical loading,p1
+P1-E08,1,"T(x,y)=T0*((1+0.05*x)/(1+0.05*y))^(1/4)-273.15; c_ij=(2i+1)*(2j+1)*E[T*P_i(x)*P_j(y)]; var=sum(c_ij^2/((2i+1)*(2j+1))) for i+j>0","Uniform independent priors, Legendre PCE, total degree 4, compare quadrature",p1
+P2-E01,2A,I=P1/(N*Vs); Rt=Vs/I; R1=f1*Rt; R2=f2*Rt; RL=(1-f1-f2)*Rt; Q1=N*I^2*R1,Ideal loaded DC source; explicit loss fractions,phase2A
+P2-E02,2B,"Vn=Vs-I*R1; C=2*I*Vn*dt/min(Vhi^2-Vn^2,Vn^2-Vlo^2); E=C*V^2/2; tau=C/(1/R1+1/(R2+RL))",Ideal shunt storage; local mismatch model,phase2B
+P2-E03,2C,VL=I*RL; Q2=N*I^2*R2; P2=N*I^2*RL; P1=Q1+Q2+P2,Steady passive DC energy balance,phase2C
+P2-E04,2C,Arad=(Q1+Q2)/(eps*sigma*T^4); Mrad=Arad*mA; Mconditioning=P1/specificPower,Conditional radiator and equipment mass bookkeeping,phase2C
+P3-E01,3,P_RF=eta_RF*P2; Q_RF=(1-eta_RF)*P2,"Conditional energy balance, not a device solution",p3
+P3-E02,3,Mean RF=P_RF/N_target; mean DC=P2/N_target,Target arithmetic; actual rating and count unidentified,p3
+P3-E03,3,qnet=eps*sigma*T^4-qabs; A_rad=Q_RF/qnet; M_rad=A_rad*mA,Ideal conditional thermal budget,p3
+P3-E04,3,M_RF=P_RF/specificPower; Mrem=Mtarget-Mfoil-MPV-Mconditioning-McircuitRad-MrfRad-MRF; Mbudget=Mrem-N*(mfeed+mother+mbuffer+mcontrol),Conditional bookkeeping only; omitted actual hardware unknown,RunPole audit
+P4-E01,4,D=AU*sqrt(r_E_AU^2+r_P_AU^2); time=D/c,"Illustrative perpendicular geometry, not a trajectory",p4
+P4-E02,4,P_arrival=P_RF*xi; 0<=xi<=1; P_RF=P_arrival+P_not_arrived,"Conservation bound, transfer fraction and received power unidentified",p4

@@ -1,0 +1,134 @@
+ID,Phase,Variable,Unit,Evidence,Equation,Definition,Pole1,Pole2
+P0-V001,0,IrradianceFunction,W/m²,symbolic identity,P0-E01,Unsubstituted function,L/(4*pi*r^2),L/(4*pi*r^2)
+P0-V002,0,Pi,dimensionless,mathematical constant,P0-E01,"Circle constant, symbolic",Pi,Pi
+P1-V003,1,SolarLuminosity,W,IAU nominal constant,P0-E01,Nominal solar luminosity,3.828e+26,3.828e+26
+P1-V004,1,AU,m,exact definition,-,Astronomical unit,149597870700,149597870700
+P1-V005,1,LightSpeed,m/s,exact SI,-,Vacuum light speed,299792458,299792458
+P1-V006,1,StefanBoltzmann,W/m²/K⁴,rounded physical constant,-,Stefan-Boltzmann constant,5.670374419e-08,5.670374419e-08
+P1-V007,1,SolarMu,m³/s²,assumed design input,-,Nominal solar gravitational parameter approximation,1.32712440018e+20,1.32712440018e+20
+P1-V008,1,DistanceAU,AU,assumed design input,-,Selected heliocentric distance,0.3,0.3
+P1-V009,1,Distance,m,"derived, conditional on inputs",P1-E01,Heliocentric radius,44879361210.0,44879361210.0
+P1-V010,1,Irradiance,W/m²,"derived, conditional on inputs",P0-E01,Nominal flux,15124.071837873062,15124.071837873062
+P1-V011,1,Gravity,m/s²,"derived, conditional on inputs",P1-E01,Point-Sun gravitational acceleration,0.0658898168773012,0.0658898168773012
+P1-V012,1,EquivalentRadius,m,assumed design input,-,Surface-equivalent radius,25000000.0,25000000.0
+P1-V013,1,Sag,m,assumed design input,-,Illustrative cap sag,9825.653,9825.653
+P1-V014,1,SheetArea,m²,"derived, conditional on inputs",P1-E02,"Surface area, equivalent disk",1963495408493620.8,1963495408493620.8
+P1-V015,1,CapBaseRadius,m,"derived, conditional on inputs",P1-E02,Cap projected base radius before tilt,24999998.06913079,24999998.06913079
+P1-V016,1,CurvatureRadius,m,"derived, conditional on inputs",P1-E02,Cap sphere radius,31804501950.150284,31804501950.150284
+P1-V017,1,NominalModuleArea,m²,assumed design input,-,Design module area,10000,10000
+P1-V018,1,Modules,count,"derived, conditional on inputs",P1-E02,Integer equal-area module count,196349540850,196349540850
+P1-V019,1,ModuleArea,m²,"derived, conditional on inputs",P1-E02,Actual area per module,9999.999999967511,9999.999999967511
+P1-V020,1,Sectors,count,assumed design input,-,Management regions,999,999
+P1-V021,1,SectorSmallModules,count,"derived, conditional on inputs",P1-E02,Modules in smaller sector,196546086,196546086
+P1-V022,1,SectorLargeCount,count,"derived, conditional on inputs",P1-E02,Number of larger sectors,936,936
+P1-V023,1,PVFraction,ratio,assumed design input,-,"Active selected PV coverage, not solved optimum",0.00025497121,0.00025497121
+P1-V024,1,PVEfficiency,ratio,assumed design input,-,Nominal electrical efficiency,0.16,0.16
+P1-V025,1,PVAbsorptance,ratio,assumed design input,-,Nominal absorptance,0.7,0.7
+P1-V026,1,PVEmissivitySum,ratio,assumed design input,-,Two-face effective emissivity,1.01,1.01
+P1-V027,1,PVArea,m²,"derived, conditional on inputs",P1-E03,Sun-facing PV area,500634800133.0628,500634800133.0628
+P1-V028,1,GeneratedPower,W,"derived, conditional on inputs",P1-E03,Nominal DC source output,1211461869080266.2,1211461869080266.2
+P1-V029,1,PVAreaPerModule,m²,"derived, conditional on inputs",P1-E03,PV area per module,2.549712099991716,2.549712099991716
+P1-V030,1,PVHeatOperating,W,"derived, conditional on inputs",P1-E04,PV absorbed less generated,4088683808145898.0,4088683808145898.0
+P1-V031,1,PVHeatInhibited,W,"derived, conditional on inputs",P1-E04,PV heat with generation inhibited,5300145677226164.0,5300145677226164.0
+P1-V032,1,PVTempOperating,°C,"derived, conditional on inputs",P1-E04,Ideal radiative equilibrium,341.3647976330665,341.3647976330665
+P1-V033,1,PVTempInhibited,°C,"derived, conditional on inputs",P1-E04,Ideal inhibited radiative equilibrium,382.554879139351,382.554879139351
+P1-V034,1,PVLimit,°C,assumed design input,-,Trial temperature limit,400,400
+P1-V035,1,PVMinDistanceAU,AU,"derived, conditional on inputs",P1-E04,Conditional thermal distance bound,0.28465209535141645,0.28465209535141645
+P1-V036,1,Specular,ratio,assumed design input,-,Specular optical fraction,0.74,0.74
+P1-V037,1,Diffuse,ratio,assumed design input,-,Lambertian diffuse fraction,0.12,0.12
+P1-V038,1,ReflectorAbsorptance,ratio,assumed design input,-,Optical absorption,0.14,0.14
+P1-V039,1,ReflectorEmissionSum,ratio,assumed design input,-,Two-face effective emissivity,0.2,0.2
+P1-V040,1,AluminumDensity,kg/m³,assumed design input,-,Nominal density,2700,2700
+P1-V041,1,FoilThickness,m,assumed design input,-,Trial foil thickness,5e-08,5e-08
+P1-V042,1,PVArealMass,kg/m²,assumed design input,-,Trial PV areal mass,0.04,0.04
+P1-V043,1,HeadOnForce,N,"derived, conditional on inputs",P1-E05,Ideal optical radial force,180267596197.0261,180267596197.0261
+P1-V044,1,MassFraction,ratio,assumed design input,-,Fraction of head-on support,0.9,0.9
+P1-V045,1,TargetMass,kg,"derived, conditional on inputs",P1-E05,Ideal total installed mass target,2462305167419.806,2462305167419.806
+P1-V046,1,TrimAngle,deg,"derived, conditional on inputs",P1-E05,"Scalar tilt, no thermal recoil",16.021248110633927,16.021248110633927
+P1-V047,1,RadialResidual,N,"derived, conditional on inputs",P1-E05,Numerical force residual,0.0,0.0
+P1-V048,1,ProjectedArea,m²,"derived, conditional on inputs",P1-E05,Ideal independent-facet projected area,1887251533055135.2,1887251533055135.2
+P1-V049,1,ReflectorTemp,°C,"derived, conditional on inputs",P1-E04,Reflector radiative equilibrium,377.71004855364106,377.71004855364106
+P1-V050,1,FoilMass,kg,"derived, conditional on inputs",P1-E06,Foil-only mass,265004294448.62085,265004294448.62085
+P1-V051,1,PVMass,kg,"derived, conditional on inputs",P1-E06,PV mass,20025392005.322514,20025392005.322514
+P1-V052,1,RemainingSheetMass,kg,"derived, conditional on inputs",P1-E06,Allowance before downstream equipment; not BOM,2177275480965.8628,2177275480965.8628
+P1-V053,1,ThermalRecoilBound,ratio,"derived, conditional on inputs",P1-E05,One-sided Lambertian reflector recoil vs weight,0.054756942937796406,0.054756942937796406
+P1-V054,1,MembraneSpan,m,assumed design input,-,Illustrative supported span,10,10
+P1-V055,1,MembraneDeflection,m,assumed design input,-,Illustrative deflection,0.05,0.05
+P1-V056,1,HeadOnPressure,Pa,"derived, conditional on inputs",P1-E05,Optical pressure head-on,9.181622155727805e-05,9.181622155727805e-05
+P1-V057,1,Galerkin9,ratio,"derived, conditional on inputs",P1-E07,"Square membrane coefficient, odd indices through 9",0.0737953778605807,0.0737953778605807
+P1-V058,1,Galerkin31,ratio,"derived, conditional on inputs",P1-E07,"Square membrane coefficient, odd indices through 31",0.07366745860504183,0.07366745860504183
+P1-V059,1,Galerkin101,ratio,"derived, conditional on inputs",P1-E07,"Square membrane coefficient, odd indices through 101",0.07367147496644837,0.07367147496644837
+P1-V060,1,MembraneTension,N/m,"derived, conditional on inputs",P1-E07,Ideal uniform tension,0.013528472935941772,0.013528472935941772
+P1-V061,1,MembraneStress,Pa,"derived, conditional on inputs",P1-E07,Foil-only stress,270569.45871883543,270569.45871883543
+P1-V062,1,MembraneFirstMode,Hz,"derived, conditional on inputs",P1-E07,Ideal unloaded membrane fundamental frequency,0.707852070126964,0.707852070126964
+P1-V063,1,PVUncertaintyHalfWidth,ratio,assumed design input,-,"Illustrative independent uniform flux/emissivity variation, not observed",0.05,0.05
+P1-V064,1,PVPredictedMean,°C,"derived, conditional on inputs",P1-E08,Fourth-order Legendre polynomial chaos mean,382.5890710507718,382.5890710507718
+P1-V065,1,PVPredictedSD,°C,"derived, conditional on inputs",P1-E08,Conditional PCE standard deviation,6.696570080371667,6.696570080371667
+P1-V066,1,PVQuadratureSD,°C,"derived, conditional on inputs",P1-E08,Direct quadrature crosscheck,6.696570080371701,6.696570080371701
+P1-V067,1,PVBoundLow,°C,"derived, conditional on inputs",P1-E08,Bound under specified priors,366.35212486961746,366.35212486961746
+P1-V068,1,PVBoundHigh,°C,"derived, conditional on inputs",P1-E08,Bound under specified priors,399.1681547126359,399.1681547126359
+P1-V069,1,RadialEigenvalue,1/s,"derived, conditional on inputs",P1-E05,Ideal matched inverse-square radial model: double zero eigenvalue; not stable qualification,0,0
+P2-V070,2,SourceVoltage,V,assumed design input,-,"Ideal module source voltage, not magnetron terminal voltage",400,400
+P2-V071,2,BufferLow,V,assumed design input,-,Trial buffer minimum,300,300
+P2-V072,2,BufferHigh,V,assumed design input,-,Trial buffer maximum,400,400
+P2-V073,2,BufferTime,s,assumed design input,-,Required full mismatch each direction,0.001,0.001
+P2-V074,2,R1LossFraction,ratio,assumed design input,-,Selected fraction of source power,0.05,0.05
+P2-V075,2,R2LossFraction,ratio,assumed design input,-,Selected fraction of source power,0.0475,0.0475
+P2-V076,2,ModuleCurrent,A,"derived, conditional on inputs",P2-E01,Nominal DC source current,15.42481158646756,15.42481158646756
+P2-V077,2,R1,ohm,"derived, conditional on inputs",P2-E01,Equivalent first resistance per module,1.2966122722397677,1.2966122722397677
+P2-V078,2,R2,ohm,"derived, conditional on inputs",P2-E01,Equivalent second resistance per module,1.2317816586277792,1.2317816586277792
+P2-V079,2,LoadR,ohm,"derived, conditional on inputs",P2-E01,Illustrative effective load; not RF device impedance,23.403851513927805,23.403851513927805
+P2-V080,2,CapNodeV,V,"derived, conditional on inputs",P2-E02,Steady capacitor node,380.0,380.0
+P2-V081,2,LoadV,V,"derived, conditional on inputs",P2-E03,Steady module load port,360.99999999999994,360.99999999999994
+P2-V082,2,Capacitance,F,"derived, conditional on inputs",P2-E02,Ideal bidirectional mismatch sizing at actual nominal node,0.0007514651798535478,0.0007514651798535478
+P2-V083,2,CapEnergy,J,"derived, conditional on inputs",P2-E02,Nominal stored energy per equivalent,54.25578598542615,54.25578598542615
+P2-V084,2,CapReserveCharge,J,"derived, conditional on inputs",P2-E02,Upward storage reserve,5.8614284028576735,5.8614284028576735
+P2-V085,2,CapReserveDischarge,J,"derived, conditional on inputs",P2-E02,Downward storage reserve,20.4398528920165,20.4398528920165
+P2-V086,2,CapTimeConstant,s,"derived, conditional on inputs",P2-E02,Small signal ideal source/load RC time constant,0.0009256410256410256,0.0009256410256410256
+P2-V087,2,Capacitors,count,"derived, conditional on inputs",P2-E02,"Equivalent capacitors, not physical elements",196349540850,196349540850
+P2-V088,2,R1Heat,W,"derived, conditional on inputs",P2-E01,Pole resistor loss,60573093454013.31,60573093454013.31
+P2-V089,2,R2Heat,W,"derived, conditional on inputs",P2-E03,Pole resistor loss,57544438781312.65,57544438781312.65
+P2-V090,2,ConditionedPower,W,"derived, conditional on inputs",P2-E03,Ideal DC output,1093344336844940.1,1093344336844940.1
+P2-V091,2,ConditioningEfficiency,ratio,"derived, conditional on inputs",P2-E03,Derived from chosen losses,0.9024999999999999,0.9024999999999999
+P2-V092,2,EnergyResidual,W,"derived, conditional on inputs",P2-E03,"Steady energy accounting, numerical residual",0.25,0.25
+P2-V093,2,ConditioningSpecificPower,W/kg,assumed design input,-,Trial equipment mass model,20000,20000
+P2-V094,2,ConditioningMass,kg,"derived, conditional on inputs",P2-E04,"Mass allocation, not BOM",60573093454.01331,60573093454.01331
+P2-V095,2,CircuitRadiatorTemp,°C,assumed design input,-,Trial radiator temperature,100,100
+P2-V096,2,CircuitRadiationFactor,ratio,assumed design input,-,Effective emission and view factor,0.81,0.81
+P2-V097,2,CircuitRadiatorArea,m²,"derived, conditional on inputs",P2-E04,"Ideal cold-space radiator area, no absorbed load",132642844169.10342,132642844169.10342
+P2-V098,2,CircuitRadiatorArealMass,kg/m²,assumed design input,-,Trial radiator areal mass,0.1,0.1
+P2-V099,2,CircuitRadiatorMass,kg,"derived, conditional on inputs",P2-E04,Ideal radiator mass allocation,13264284416.910343,13264284416.910343
+P3-V100,3,RFEfficiency,ratio,assumed design input,-,"Conditional conversion target, not measured",0.9,0.9
+P3-V101,3,RFEnvelope,W,"derived, conditional on inputs",P3-E01,Conditional emitted RF source energy rate,984009903160446.1,984009903160446.1
+P3-V102,3,RFHeat,W,"derived, conditional on inputs",P3-E01,Conditional conversion waste heat,109334433684493.98,109334433684493.98
+P3-V103,3,MagnetronTargets,count,assumed design input,-,Tentatively closed single-device target; no demonstrated rating,155844,155844
+P3-V104,3,MeanRFPerTarget,W,"derived, conditional on inputs",P3-E02,"Arithmetic average required, not device capability",6314069859.349389,6314069859.349389
+P3-V105,3,MeanDCPerTarget,W,"derived, conditional on inputs",P3-E02,Arithmetic average allocation,7015633177.054876,7015633177.054876
+P3-V106,3,EnergyResidualRF,W,"derived, conditional on inputs",P3-E01,Conditional conversion balance,0.015625,0.015625
+P3-V107,3,RFRadiatorTemp,°C,assumed design input,-,Conditional radiator temperature,350,350
+P3-V108,3,RFRadiationFactor,ratio,assumed design input,-,Effective emissivity times cold view,0.81,0.81
+P3-V109,3,RFAbsorbedLoad,W/m²,assumed design input,-,Illustrative external thermal load,700,700
+P3-V110,3,RFNetRadiatingFlux,W/m²,"derived, conditional on inputs",P3-E03,Ideal net radiative flux,6225.755457754275,6225.755457754275
+P3-V111,3,RFRadiatorArea,m²,"derived, conditional on inputs",P3-E03,Conditional total area,17561633190.766632,17561633190.766632
+P3-V112,3,RFRadiatorArealMass,kg/m²,assumed design input,-,Trial areal mass,0.5,0.5
+P3-V113,3,RFRadiatorMass,kg,"derived, conditional on inputs",P3-E03,Mass allocation,8780816595.383316,8780816595.383316
+P3-V114,3,RFSpecificPower,W/kg,assumed design input,-,Illustrative specific-power assumption,1000,1000
+P3-V115,3,RFEquipmentMass,kg,"derived, conditional on inputs",P3-E04,"Conditional mass allocation, not component design",984009903160.4462,984009903160.4462
+P3-V116,3,ResidualMassBeforeUnknowns,kg,"derived, conditional on inputs",P3-E04,"Upper unassigned allowance, excludes wiring, storage, protection, support etc.",1110647383339.1094,1110647383339.1094
+P3-V117,3,DistributionVoltageTarget,V,assumed design input,-,"Conditional regional distribution target, not established terminal voltage",1000000,1000000
+P3-V118,3,FeederMassAllowancePerModule,kg,assumed design input,-,"Trial aggregate allowance, not installed mass",2,2
+P3-V119,3,OtherElectricalAllowancePerModule,kg,assumed design input,-,Trial allowance for electrical infrastructure,1,1
+P3-V120,3,BufferProtectionAllowancePerModule,kg,assumed design input,-,Trial buffer/protection allocation; adequacy unverified,0.1,0.1
+P3-V121,3,ControlAllowancePerModule,kg,assumed design input,-,Trial controls allocation,0.1,0.1
+P3-V122,3,RemainingConditionalAllocation,kg,"derived, conditional on inputs",P3-E04,"Budget remainder only; omitted structural, thermal and component details unresolved",482328852619.1094,482328852619.1094
+P3-V123,3,VerifiedIndividualCapacity,W,unidentified,P3-E02,No validated single-device EM solution,UNIDENTIFIED,UNIDENTIFIED
+P3-V124,3,ActualMagnetronCount,count,unidentified,P3-E02,Cannot derive count from unproven rating,UNIDENTIFIED,UNIDENTIFIED
+P3-V125,3,Spectrum,Hz,unidentified,P3-E01,Emitted spectrum not established,UNIDENTIFIED,UNIDENTIFIED
+P4-V126,4,EarthOrbitAU,AU,assumed design input,-,Illustrative circular ecliptic distance,1,1
+P4-V127,4,PropagationDistance,m,"derived, conditional on inputs",P4-E01,Illustrative perpendicular configuration (not trajectory),156184762318.83688,156184762318.83688
+P4-V128,4,LightTime,s,"derived, conditional on inputs",P4-E01,Vacuum propagation delay,520.9762892662126,520.9762892662126
+P4-V129,4,ArrivalLower,W,"derived, conditional on inputs",P4-E02,Unconditional lower energy bound,0,0
+P4-V130,4,ArrivalUpper,W,"derived, conditional on inputs",P4-E02,"Conservation ceiling only, not a delivered or safe power rating",984009903160446.1,984009903160446.1
+P4-V131,4,TransferFraction,ratio,unidentified,P4-E02,Unknown capture and environmental loss,UNIDENTIFIED,UNIDENTIFIED
+P4-V132,4,ReceivedPower,W,unidentified,P4-E02,No validated receiver or propagation coupling,UNIDENTIFIED,UNIDENTIFIED
+P4-V133,4,SafeAcceptedPower,W,unidentified,P4-E02,Requires separate acceptance assessment,UNIDENTIFIED,UNIDENTIFIED
